@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f4f4f4;
+}
+
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+    height: 30%;
+    
+}
+
+.logo p{
+font-family: "Montserrat", sans-serif;
+font-weight: 400;
+margin-top: 10px;
+font-size: 15px;
+line-height: 20px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+  font-family: "Playfair Display", serif;
+}
+
+.home-image{
+    margin-top: 20px;
+}
+
+.home-image img{
+    max-width: 100%;
+    height: auto;
+}
+
+.food-beverage-spotlight{
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+}
+.food-beverage-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.one-pic-card{
+    display: flex;
+    justify-content: start;
+    width: 50%;
+    
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 50%;
+    border: 1px solid grey;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+.title{
+    font-family: "Montserrat", sans-serif;
+    color:#888888;
+    font-weight: 700px;
+    font-size: 10px;
+    line-height: 21px;
+    padding-top: 10px;
+}
+
+.heading{
+font-family: "Playfair Display", serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+}
+
+.description{
+font-family: "Montserrat", sans-serif;
+
+
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+padding: 15px;
+}
+
+.two-pic-card{
+    display: flex;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 50%;
+}
+
+.logo-with-description{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+}
+
+
+  .collage1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .first-1{
+    margin-top: 260px;
+    padding: 10px;
+    width: 165px;
+    height: 165px;
+  }
+
+  .first-2{
+    width: 400px;
+    height: 400px;
+    padding: 10px;
+    margin-top: 30px;
+    padding-left: none;
+  }
+
+  .first-3{
+    margin-top: 80px;
+    width: 350px;
+    height: 350px;
+    padding: 10px;
+  }
+
+  .first-4{
+    margin-top: 80px;
+    width: 350px;
+    height: 350px;
+    padding: 10px;
+  }
+
+  .first-5{
+    margin-top: 190px;
+    width: 240px;
+    height: 240px;
+    padding: 10px;
+  }
+
+  .collage2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .second-1{
+    margin-bottom: 150px;
+    width: 350px;
+    height: 350px;
+    padding: 10px;
+  }
+
+  .second-2{
+    margin-bottom: 100px;
+    width: 400px;
+    height: 400px;
+    padding: 10px;
+  }
+
+  .second-3{
+    margin-bottom: 255px;
+    width: 240px;
+    height: 240px;
+    padding: 10px;
+  }
+
+  .second-4{
+    margin-bottom: 330px;
+    width: 165px;
+    height: 165px;
+    padding: 10px;
+  }
+
+  .second-5{
+    margin-bottom: 145px;    
+    width: 350px;
+    height: 350px;
+    padding: 10px;
+  }
+
+  .our-brand-section{
+    background-color: black;
+    color: white;
+  }
+
+  .photo-section-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding-top: 30px;
+  }
+
+  .photo-section-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding-top: 30px;
+  }
+
+  .our-brand-section{
+    padding-top: 40px;
+    padding-bottom: 50px;
+  }
+
+  .beach-photo-section{
+    display: flex;
+
+  }
+
+  .beach-1{
+    background-image: url("./images/location-los-angeles_84c58342.jpg.png");
+    width: 760px;
+    height: 330px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+  }
+
+  .beach-2{
+    background-image: url("./images/location-monterey_f4df6165.jpg\ \(1\).png");
+    width: 760px;
+    height: 330px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+  }
+
+  .interested-in-working-section{
+    background-color: #ffffff;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sign-up-section{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    gap: 30px;
+  }
+
+  .input-section{
+    display: flex;
+    gap: 20px;
+  }
+
+  .input-section input{
+    background-color: black;
+    padding: 10px;
+    width: 100%;
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    color: white;
+    padding-right: 200px;
+   
+  }
+
+  .input-section button{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    padding: 15px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .footer-section{
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    
+  }
+
+  .footer-logo-section{
+    padding-top: 40px;
+    padding-left: 150px;
+  }
+
+  .footer-text-section{
+    display: flex;
+  }
+
+  .footer-text-section-1{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px;
+  }
+
+  .footer-last-line{
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+
+  

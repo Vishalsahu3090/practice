@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#title{
+    padding: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    position: static;
+    background-color: blueviolet;
+    color: white;
+}
+
+#form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#todo-input{
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 8px;
+    width: 30%;
+}
+
+button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(79, 243, 79);
+    cursor: pointer;
+    border-color: aliceblue;
+}
+#todo-list{
+    list-style-type: disc;
+    padding: 0;
+    margin: 20px auto;
+    width: 30%;
+}
+
+body{
+    background-color: #f0f0f0;
+}
+
+.delete{
+    background-color: rgb(244, 55, 55);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px 5px;
+    margin-left: 10px;
+}
+
